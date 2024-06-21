@@ -27,6 +27,8 @@ git clone https://github.com/monazeyma/Anvelo.git
 In the project directory, create a virtual environment. Use venv to do this:
 ```bash
 cd Anvelo
+```
+```bash
 python -m venv venv
 ```
 ### 3. Activate the Virtual Environment:
