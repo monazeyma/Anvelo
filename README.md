@@ -8,6 +8,28 @@
 - [Authors](#authors)
 
 ## About the Project
+The Anvelo(ToDoList) project is a simple and efficient application designed to help users manage their tasks and stay organized. Whether you are planning your day, organizing a project, or keeping track of your personal to-do items, this application provides an intuitive interface to manage your tasks effectively.
+### Key Features
+- **Add Tasks:** Quickly add new tasks with a title and optional description.
+- **Edit Tasks:** Modify existing tasks to keep your list up to date.
+- **Delete Tasks:** Remove tasks that are no longer needed.
+- **Mark as Complete:** Easily mark tasks as completed to keep track of your progress.
+- **User-friendly Interface:** A clean and intuitive UI that makes task management simple and enjoyable.
+
+### Technologies Used
+- **Frontend:** HTML, CSS, JavaScript(with Ajax for asynchronous requests)
+- **Backend:** Python, Flask
+- **Database:** SQLite
+- **Version Control:** Git and GitHub
+
+### Motivation
+
+The motivation behind the Anvelo project is to create a straightforward yet powerful tool to assist individuals in managing their daily activities. With a focus on simplicity and functionality, this application aims to enhance productivity and organization for users of all backgrounds.
+
+### Getting Started
+To get started with the Anvelo project, follow the installation instructions provided in the next sections. Whether you are a developer looking to contribute or a user seeking a reliable task management tool, this project is designed to cater to your needs.
+
+We hope you find the Anvelo application useful and look forward to your feedback and contributions!
 
 ## Usage
 To use this app, you can choose one of the following two ways.  
