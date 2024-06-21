@@ -18,9 +18,9 @@ The Anvelo(ToDoList) project is a simple and efficient application designed to h
 
 ### Technologies Used
 - **Frontend:** HTML, CSS, JavaScript(with Ajax for asynchronous requests)
-- **Backend:** Python, Flask
+- **Backend:** Python (Flask)
 - **Database:** SQLite
-- **Version Control:** Git and GitHub
+- **Version Control:** Git (GitHub)
 
 ### Motivation
 
