@@ -5,7 +5,7 @@
 - [About the Project](#about-the-project)
 - [Installation](#installation)
 - [Usage](#usage)
-- [Authors](#authors)
+- [Creators](#creators)
 
 ## About the Project
 The Anvelo(ToDoList) project is a simple and efficient application designed to help users manage their tasks and stay organized. Whether you are planning your day, organizing a project, or keeping track of your personal to-do items, this application provides an intuitive interface to manage your tasks effectively.
