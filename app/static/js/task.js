@@ -51,7 +51,7 @@ document.addEventListener("DOMContentLoaded", () => {
         newTaskCard.classList.add("task-card");
         newTaskCard.setAttribute("data-task-id", taskId); // Store taskId in the element
         newTaskCard.innerHTML = `
-            <div class="task-title">Title: <input type="text" placeholder="Enter title" class="editable" value="${title}" ${isSaved ? 'readonly' : ''}></div>
+            <div class="task-title">Title: <input type="text" placeholder="Enter title" class="editable" value="${title}" ${isSaved ? 'readonly' : ''} required></div>
             <div class="task-content">Description: <textarea placeholder="Enter description" class="editable" rows="2" ${isSaved ? 'readonly' : ''}>${description}</textarea></div>
             <input type="date" class="task-deadline" value="${deadline}" ${isSaved ? 'readonly' : ''}>
             <div class="task-actions">
@@ -75,6 +75,12 @@ document.addEventListener("DOMContentLoaded", () => {
             const title = titleEditable.value;
             const description = descEditable.value;
             const deadline = newTaskCard.querySelector(".task-deadline").value;
+
+            if (!title.trim()) {
+                alert("Title cannot be Empty!");
+                return;
+            }
+
 
             const taskData = { title, description, deadline, user_id };
 
